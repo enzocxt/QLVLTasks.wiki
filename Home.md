@@ -4,6 +4,14 @@ command:
 ```shell
 $ python alpino2tab-v2-LeNC.py -c -c -e'latin-1' -f -a -l -p -r -w BL_20051230_01.alpino.xml > alpino.log 2>&1
 ```
+#### TwNC
+No?
+#### LeNC
+#### SoNaR
+WR-P-P-G0000999.data.ids.xml
+```
+ERROR: negative value for head. Skipping input file ../test_data/error/WR-P-P-G0000999.data.ids.xml
+```
 error:
 ```
 converting ../test_data/error/BL_20051230_01.alpino.xml to BL_20051230_01.alpino.conll
