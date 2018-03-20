@@ -27,6 +27,17 @@ Traceback (most recent call last):
     root = index[i].getAttribute('root').replace(' ','_')
 KeyError: 17
 ```
+volkskrant20001229.alpino.xml
+```
+Traceback (most recent call last):
+  File "/home/enzocxt/Downloads/alpino2conll/alpino2tab-v2-TwNC.py", line 463, in <module>
+    convert(open(xmlfn), codecs.open(tabfn, 'w', options.encoding))
+  File "/home/enzocxt/Downloads/alpino2conll/alpino2tab-v2-TwNC.py", line 57, in convert
+    writeOutput(tokens, index, tabstream)
+  File "/home/enzocxt/Downloads/alpino2conll/alpino2tab-v2-TwNC.py", line 318, in writeOutput
+    root = index[i].getAttribute('root').replace(' ','_')
+KeyError: 23
+```
 #### LeNC
 #### SoNaR
 WR-P-P-G0000999.data.ids.xml
