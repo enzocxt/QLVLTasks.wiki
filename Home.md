@@ -10,7 +10,7 @@ parool20001230.alpino.xml
 xml.parsers.expat.ExpatError: not well-formed (invalid token): line 5, column 103
 ```
 This error was caused by special characters like "Belgi�".
-The first line of every xml file has the encoding format and the xml.dom.minidom.parseString() method needs this information. So after add this line to every split sentences, the problem is solved. ([Source](https://mail.python.org/pipermail/tutor/2006-November/050757.html))
+The first line of every xml file has the encoding format and the xml.dom.minidom.parseString() method needs this information. So after add this line to every split sentences, the problem is solved. ([web page](https://mail.python.org/pipermail/tutor/2006-November/050757.html))
 
 parool20001230.alpino.xml
 ```
