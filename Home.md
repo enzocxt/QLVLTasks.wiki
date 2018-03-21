@@ -7,6 +7,13 @@ $ python alpino2tab-v2-LeNC.py -c -c -e'latin-1' -f -a -l -p -r -w BL_20051230_0
 #### TwNC
 parool20001230.alpino.xml
 ```
+xml.parsers.expat.ExpatError: not well-formed (invalid token): line 5, column 103
+```
+This error was caused by special characters like "Belgi�".
+The first line of every xml file has the encoding format and the xml.dom.minidom.parseString() method needs this information. So after add this line to every split sentences, the problem is solved.
+
+parool20001230.alpino.xml
+```
 Traceback (most recent call last):
   File "/home/enzocxt/Downloads/alpino2conll/alpino2tab-v2-TwNC.py", line 463, in <module>
     convert(open(xmlfn), codecs.open(tabfn, 'w', options.encoding))
