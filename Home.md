@@ -46,6 +46,19 @@ Traceback (most recent call last):
 KeyError: 23
 ```
 #### LeNC
+DT_20051230_01.alpino.xml
+DT_20051231_01.alpino.xml
+```
+xml.parsers.expat.ExpatError: not well-formed (invalid token)
+```
+These two files has special characters that could not be parsed by xml parser.
+The xQuery model has same problem with these two files.
+
+NB_20051231_01.alpino.xml
+```
+edition = '_'.join(ed.firstChild.data for ed in art.getElementsByTagName("edition"))
+AttributeError: 'NoneType' object has no attribute 'data'
+```
 #### SoNaR
 WR-P-P-G0000999.data.ids.xml
 ```
