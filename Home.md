@@ -45,6 +45,14 @@ Traceback (most recent call last):
     root = index[i].getAttribute('root').replace(' ','_')
 KeyError: 23
 ```
+#### Possible reason
+Take the following sentence as example:  
+_De Surinaamse politicus en vakbondsleider Fred Derby , enige overlevende van de Decembermoorden in 1982 , heeft in 1984 tegen journalist Willem Oltmans gezegd dat Desi Bouterse niet aanwezig was bij de executies in Fort Zee landia ._  
+The "_Zee_" and "_landia_" were split into two tokens. But in the xml node they compose to be one.  
+```xml
+<node begin="35" end="36" frame="proper_name(both,'LOC')" id="56" neclass="LOC" num="both" pos="name" rel="mwp" root="Zee landia" word="Zee landia"/>
+```
+Then during calculation, the number of xml nodes is less than the number of tokens which raises KeyError of index dict.
 #### LeNC
 DT_20051230_01.alpino.xml
 DT_20051231_01.alpino.xml
