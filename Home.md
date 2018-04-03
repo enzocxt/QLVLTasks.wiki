@@ -5,13 +5,21 @@ command:
 $ python alpino2tab-v2-LeNC.py -c -c -e'latin-1' -f -a -l -p -r -w BL_20051230_01.alpino.xml > alpino.log 2>&1
 ```
 #### TwNC
+##### IndexError
+```
+Traceback (most recent call last):
+    ...
+    sentence = dom.getElementsByTagName("sentence")[0].childNodes[0].data
+IndexError: list index out of range
+```
+##### ExpatError
 parool20001230.alpino.xml
 ```
 xml.parsers.expat.ExpatError: not well-formed (invalid token): line 5, column 103
 ```
 This error was caused by special characters like "Belgi�".
 The first line of every xml file has the encoding format and the xml.dom.minidom.parseString() method needs this information. So after add this line to every split sentences, the problem is solved. ([web page](https://mail.python.org/pipermail/tutor/2006-November/050757.html))
-
+##### KeyError
 parool20001230.alpino.xml
 ```
 Traceback (most recent call last):
