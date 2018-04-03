@@ -12,6 +12,7 @@ Traceback (most recent call last):
     sentence = dom.getElementsByTagName("sentence")[0].childNodes[0].data
 IndexError: list index out of range
 ```
+Reason: one sentence only has _ROOT_. There is no real sentence in xml (or xml element does not have sentence tag). So when calling _getTokens()_ method, it raises an IndexError.
 ##### ExpatError
 parool20001230.alpino.xml
 ```
