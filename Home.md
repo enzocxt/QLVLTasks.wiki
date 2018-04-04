@@ -5,7 +5,7 @@ command:
 $ python alpino2tab-v2-LeNC.py -c -c -e'latin-1' -f -a -l -p -r -w BL_20051230_01.alpino.xml > alpino.log 2>&1
 ```
 #### TwNC
-##### IndexError
+##### IndexError (solved)
 ```
 Traceback (most recent call last):
     ...
@@ -19,13 +19,13 @@ nrc20020215.alpino.xml
 ad20041222.alpino.xml  
 These three files have _ExpatError_ but different with the next _ExpatError_. They are caused by incorrect formatted xml elements.
 
-parool20001230.alpino.xml
+parool20001230.alpino.xml (solved)
 ```
 xml.parsers.expat.ExpatError: not well-formed (invalid token): line 5, column 103
 ```
 This error was caused by special characters like "Belgi�".
 The first line of every xml file has the encoding format and the xml.dom.minidom.parseString() method needs this information. So after add this line to every split sentences, the problem is solved. ([web page](https://mail.python.org/pipermail/tutor/2006-November/050757.html))
-##### KeyError
+##### KeyError (solved)
 parool20001230.alpino.xml
 ```
 Traceback (most recent call last):
@@ -59,7 +59,7 @@ Traceback (most recent call last):
     root = index[i].getAttribute('root').replace(' ','_')
 KeyError: 23
 ```
-#### Possible reason
+##### Possible reason
 Take the following sentence as example:  
 _De Surinaamse politicus en vakbondsleider Fred Derby , enige overlevende van de Decembermoorden in 1982 , heeft in 1984 tegen journalist Willem Oltmans gezegd dat Desi Bouterse niet aanwezig was bij de executies in Fort Zee landia ._  
 The "_Zee_" and "_landia_" were split into two tokens. But in the xml node they compose to be one.  
