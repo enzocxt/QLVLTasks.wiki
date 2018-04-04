@@ -14,9 +14,9 @@ IndexError: list index out of range
 ```
 Reason: one sentence only has _ROOT_. There is no real sentence in xml (or xml element does not have sentence tag). So when calling _getTokens()_ method, it raises an IndexError.
 ##### ExpatError
-trouw20000520.alpino.xml
-nrc20020215.alpino.xml
-ad20041222.alpino.xml
+trouw20000520.alpino.xml  
+nrc20020215.alpino.xml  
+ad20041222.alpino.xml  
 These three files have _ExpatError_ but different with the next _ExpatError_. They are caused by incorrect formatted xml elements.
 
 parool20001230.alpino.xml
