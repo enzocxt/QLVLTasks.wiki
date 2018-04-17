@@ -82,6 +82,9 @@ edition = '_'.join(ed.firstChild.data for ed in art.getElementsByTagName("editio
 AttributeError: 'NoneType' object has no attribute 'data'
 ```
 #### SoNaR
+file-id: WR-P-P-G-0000121440, WR-P-P-G-0000121441.
+These two file-ids have no date information in "WR-P-P-G_newspapers.lectinfo.ned.txt".
+
 file id not in meta info: art_hook(time_out)
 
 WR-P-P-G0000999.data.ids.xml
